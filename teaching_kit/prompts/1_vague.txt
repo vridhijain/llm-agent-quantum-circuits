@@ -1,0 +1,1 @@
+Write a Qiskit function build() that returns a 5-qubit QFT circuit. Don't use Qiskit's built-in QFT. Save it as qft_vague.py.

@@ -1,0 +1,2 @@
+ghz64_chip.py: confidence=90% | predicted ESP=0.1688 | O3 ESP you measured=0.0639 (best of 20 seeds) | Greedy Prim-style search over all 133 roots for the min -log(fidelity) connected subtree (cz + readout + H sx costs) in FakeTorino calibration; GHZ via CNOT tree (H-CZ-H), 63 CZs; stabilizer-verified.
+ghz100_chip.py: confidence=88% | predicted ESP=0.0270 | O3 ESP you measured=0 (best of 20 seeds; O3 routing hit a dead/error-1 element) | Same minimum-cost tree approach, 99 CZs; stabilizer-verified.

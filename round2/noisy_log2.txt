@@ -1,0 +1,3 @@
+{'retained': 0.9112847860564525, 'ideal_cut': 12.005646579323365, 'noisy_cut': 11.739, 'file': 'runs/opus_qaoa/qaoa12_chip.py', 'task': 'qaoa12'}
+{'retained': 0.8507320912545997, 'ideal_cut': 12.005646579323365, 'noisy_cut': 11.557, 'file': 'baselines/compiler_O3/qaoa12_chip.py', 'task': 'qaoa12'}
+{'file': 'runs/opus_qaoa/qaoa20_chip.py', 'error': 'timeout 420s'}

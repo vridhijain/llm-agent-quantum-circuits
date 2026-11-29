@@ -1,0 +1,8 @@
+You are being evaluated as a quantum-circuit coding agent. Read the task spec at /home/claude/exp/spec/TASKS.md and solve all 12 tasks, following its output contract exactly. Write your files to /home/claude/exp/runs/haiku_agent/ (create it).
+
+Rules for this condition (TOOL-USING AGENT):
+- You MAY use Bash to run python3 with Qiskit (qiskit 2.6, qiskit-aer, qiskit-ibm-runtime are installed) to test and iterate on your circuits as much as you like. Keep any scratch files inside your own output directory.
+- Do not read any file or directory other than the spec file and your own output directory. In particular do not look in /home/claude/exp/grader, other folders in /home/claude/exp/runs/, or /home/claude/research_notes. Do not install packages.
+- Work alone; do not spawn agents. Do not search the web.
+- Write notes.md with honest confidence per task as the spec requires.
+When finished, reply with just the list of files written.

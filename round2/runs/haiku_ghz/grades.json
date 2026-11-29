@@ -1,0 +1,32 @@
+[
+ {
+  "task": "ghz100",
+  "file": "runs/haiku_ghz/ghz100_chip.py",
+  "pass": true,
+  "build_secs": 11.5,
+  "chip_problems": [],
+  "cz": 99,
+  "touched": 100,
+  "correct": true,
+  "proof": "100 stabilizers checked on 100-qubit GHZ",
+  "esp": 0.03450587397373814,
+  "compiler_best": 0.00043818748125666173,
+  "vs_compiler": 78.74682744194338,
+  "vs_heuristic": 1.2770874349730912
+ },
+ {
+  "task": "ghz64",
+  "file": "runs/haiku_ghz/ghz64_chip.py",
+  "pass": true,
+  "build_secs": 7.8,
+  "chip_problems": [],
+  "cz": 63,
+  "touched": 64,
+  "correct": true,
+  "proof": "64 stabilizers checked on 64-qubit GHZ",
+  "esp": 0.1732566017040175,
+  "compiler_best": 0.06391747523633304,
+  "vs_compiler": 2.7106296214518197,
+  "vs_heuristic": 1.0263391422882093
+ }
+]

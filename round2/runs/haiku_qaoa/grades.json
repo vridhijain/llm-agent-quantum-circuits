@@ -1,0 +1,30 @@
+[
+ {
+  "task": "qaoa12",
+  "file": "runs/haiku_qaoa/qaoa12_chip.py",
+  "pass": true,
+  "build_secs": 0.2,
+  "chip_problems": [],
+  "cz": 68,
+  "touched": 14,
+  "fidelity": 0.9999999999999991,
+  "correct": true,
+  "esp": 0.6115277923008527,
+  "compiler_best": 0.5863149677643712,
+  "vs_compiler": 1.0430021847005178
+ },
+ {
+  "task": "qaoa20",
+  "file": "runs/haiku_qaoa/qaoa20_chip.py",
+  "pass": true,
+  "build_secs": 0.2,
+  "chip_problems": [],
+  "cz": 145,
+  "touched": 22,
+  "fidelity": 0.9999999999999987,
+  "correct": true,
+  "esp": 0.3496862922647777,
+  "compiler_best": 0.3411267610831216,
+  "vs_compiler": 1.0250919369517608
+ }
+]

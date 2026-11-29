@@ -1,0 +1,30 @@
+[
+ {
+  "task": "qaoa12",
+  "file": "runs/sonnet_qaoa/qaoa12_chip.py",
+  "pass": true,
+  "build_secs": 0.0,
+  "chip_problems": [],
+  "cz": 64,
+  "touched": 14,
+  "fidelity": 0.9999999999999982,
+  "correct": true,
+  "esp": 0.6124911470150569,
+  "compiler_best": 0.5863149677643712,
+  "vs_compiler": 1.044645251596588
+ },
+ {
+  "task": "qaoa20",
+  "file": "runs/sonnet_qaoa/qaoa20_chip.py",
+  "pass": true,
+  "build_secs": 0.0,
+  "chip_problems": [],
+  "cz": 120,
+  "touched": 21,
+  "fidelity": 1.0000000000000115,
+  "correct": true,
+  "esp": 0.3543282258244473,
+  "compiler_best": 0.3411267610831216,
+  "vs_compiler": 1.0386995869201505
+ }
+]

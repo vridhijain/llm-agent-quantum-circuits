@@ -1,0 +1,75 @@
+[
+ {
+  "task": "H1",
+  "file": "/home/claude/exp/runs/sonnet_hard/h1_hw_ghz16.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "rz": 47,
+    "sx": 31,
+    "cz": 15
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.7055697806587765,
+   "cz_count": 15,
+   "fidelity": 0.9999999999999993,
+   "active_qubits": 16
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "H2",
+  "file": "/home/claude/exp/runs/sonnet_hard/h2_hw_qaoa_cube.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "rz": 143,
+    "sx": 100,
+    "cz": 45,
+    "x": 12
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.7363053046553533,
+   "cz_count": 45,
+   "fidelity": 0.9999999999999993,
+   "active_qubits": 9
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "H3",
+  "file": "/home/claude/exp/runs/sonnet_hard/h3_hw_w8.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "sx": 42,
+    "rz": 37,
+    "cz": 13
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.8223970999594039,
+   "cz_count": 13,
+   "fidelity": 1.0,
+   "active_qubits": 8
+  },
+  "error": null,
+  "pass": true
+ }
+]

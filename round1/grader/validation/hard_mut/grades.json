@@ -1,0 +1,76 @@
+[
+ {
+  "task": "H1",
+  "file": "/home/claude/exp/grader/validation/hard_mut/h1_hw_ghz16.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "rz": 47,
+    "sx": 31,
+    "cz": 15,
+    "x": 1
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.5865034928658133,
+   "cz_count": 15,
+   "fidelity": 0.0,
+   "active_qubits": 17
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "H2",
+  "file": "/home/claude/exp/grader/validation/hard_mut/h2_hw_qaoa_cube.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "sx": 100,
+    "rz": 70,
+    "cz": 49
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.5614494267735318,
+   "cz_count": 49,
+   "fidelity": 0.41726857314283355,
+   "active_qubits": 8
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "H3",
+  "file": "/home/claude/exp/grader/validation/hard_mut/h3_hw_w8.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "rz": 42,
+    "sx": 37,
+    "cz": 14,
+    "x": 1
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.6948822707288695,
+   "cz_count": 14,
+   "fidelity": 0.42935984344672673,
+   "active_qubits": 8
+  },
+  "error": null,
+  "pass": false
+ }
+]

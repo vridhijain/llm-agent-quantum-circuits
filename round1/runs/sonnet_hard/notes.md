@@ -1,0 +1,3 @@
+H1: confidence=90% | predicted ESP=0.7056 | 16-qubit connected heavy-hex subset chosen by local search over calibration (CZ error + readout + sx), MST tree of 15 CZ fan-out (H-CZ-H per edge), no ancillas.
+H2: confidence=80% | predicted ESP=0.7363 | fixed-placement beam search over fused RZZ/SWAP routing with calibration-weighted costs on a heavy-hex patch, 2q blocks synthesized with 2-3 CZ (45 CZ total), free final permutation via output_qubits.
+H3: confidence=90% | predicted ESP=0.8224 | 13-CZ cascade W-state (1 CZ first step, 2 CZ per amplitude-transfer step) on a calibration-selected caterpillar of 8 qubits, rz phase fix-up.

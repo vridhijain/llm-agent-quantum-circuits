@@ -1,0 +1,3 @@
+H1: confidence=95% | predicted ESP=0.7075 | 15-CZ CNOT tree (31 sx, root needs 1 sx) on the 16-qubit subtree minimising summed -log(1-err) of cz/sx/readout (greedy + local search + SA over FakeTorino calibration)
+H2: confidence=90% | predicted ESP=0.7925 | SWAP-free 18-CNOT parity network (|+>^8 is CNOT-invariant so the network starts in any basis; rz(2g) applied when a wire holds an edge parity; 18 proven minimal for the best two 8-node heavy-hex tree shapes by IDA*), best embedding chosen by ESP, then 2 sx removed by numerical rz re-optimisation (50 sx)
+H3: confidence=92% | predicted ESP=0.8141 | 13-CZ W-state chain (1-CZ first split + six 2-CZ splits) with numerically optimised angles at 36 sx plus final rz phase fix, on the best 8-qubit path (readout/cz/sx weighted)

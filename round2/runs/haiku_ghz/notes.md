@@ -1,0 +1,2 @@
+ghz64_chip.py: confidence=90% | predicted ESP=0.1733 | O3 ESP you measured=0.0639 | greedy Prim-style tree growth from every seed plus simulated annealing over connected qubit sets (cost = readout + 2 sx + cz errors, dead cz edges excluded), then GHZ as H + BFS CNOT chain on that tree with CNOT = H CZ H and H = RZ SX RZ
+ghz100_chip.py: confidence=90% | predicted ESP=0.0345 | O3 ESP you measured=0.0 (all 20 seeds placed a CZ on an edge with error 1.0) | same tree-selection and annealing search for 100 qubits, same GHZ CNOT tree construction

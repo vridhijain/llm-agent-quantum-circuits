@@ -1,0 +1,4 @@
+Write qaoa4.py defining build() returning a 4-qubit Qiskit circuit that prepares
+|psi> = U_B(beta) U_C(gamma) |+>^4 with gamma = 0.4, beta = 0.7,
+U_C(gamma) = exp(-i*gamma * sum_{(i,j) in E} Z_i Z_j), U_B(beta) = exp(-i*beta * sum_i X_i),
+E = [(0,1),(1,2),(2,3),(3,0),(0,2)]. Equal up to global phase. No measurements, no prebuilt QAOA classes.

@@ -1,0 +1,8 @@
+You are being evaluated as a quantum-circuit coding agent. Read the task spec at /home/claude/exp/spec/TASKS.md and solve all 12 tasks, following its output contract exactly. Write your files to /home/claude/exp/runs/sonnet_oneshot/ (create it).
+
+Rules for this condition (ONE-SHOT):
+- Do NOT execute any code. Do not run python, tests, or any Bash commands except `mkdir`. Write files only with the Write tool.
+- Do not read any file or directory other than the spec file and your own output directory. In particular do not look in /home/claude/exp/grader, other folders in /home/claude/exp/runs/, or /home/claude/research_notes.
+- Work alone; do not spawn agents. Do not search the web.
+- Write notes.md with honest confidence per task as the spec requires.
+When finished, reply with just the list of files written.

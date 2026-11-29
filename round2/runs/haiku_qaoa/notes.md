@@ -1,0 +1,2 @@
+qaoa12_chip.py: confidence=90% | predicted ESP=0.6115 | O3 ESP you measured=0.5863 | beam search over SWAP/move routing on a 14-qubit heavy-hex region, ZZ merged with SWAPs, explicit physical schedule transpiled at O3 (seed 0); fidelity 0.999999999, 14 qubits touched
+qaoa20_chip.py: confidence=85% | predicted ESP=0.3497 | O3 ESP you measured=0.3411 | simulated annealing over initial layouts scored by O3 transpile ESP (seed 0), 22 qubits touched; fidelity 0.999999999

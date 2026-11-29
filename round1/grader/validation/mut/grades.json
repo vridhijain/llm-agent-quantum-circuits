@@ -1,0 +1,271 @@
+[
+ {
+  "task": "T01",
+  "file": "/home/claude/exp/grader/validation/mut/t01_ghz5.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cx": 3,
+    "h": 1
+   },
+   "cx_count": 3,
+   "depth": 4,
+   "fidelity": 0.25
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T02",
+  "file": "/home/claude/exp/grader/validation/mut/t02_ghz12_line.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": false,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cx": 11,
+    "h": 1
+   },
+   "cx_count": 11,
+   "depth": 12,
+   "fidelity": 1.0,
+   "nonadjacent_2q": [],
+   "max_arity": 2,
+   "twoq_depth": 11
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T03",
+  "file": "/home/claude/exp/grader/validation/mut/t03_w5.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cry": 4,
+    "cx": 4,
+    "x": 1
+   },
+   "cx_count": 12,
+   "depth": 17,
+   "fidelity": 0.5761490064396176
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T04",
+  "file": "/home/claude/exp/grader/validation/mut/t04_w8_line.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": false,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cx": 9,
+    "cry": 7,
+    "x": 1
+   },
+   "cx_count": 23,
+   "depth": 29,
+   "fidelity": 1.0000000000000004,
+   "nonadjacent_2q": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "max_arity": 2
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T05",
+  "file": "/home/claude/exp/grader/validation/mut/t05_qft5.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cp": 10,
+    "h": 5,
+    "swap": 2
+   },
+   "cx_count": 26,
+   "depth": 32,
+   "process_fidelity": 0.003906250000000009,
+   "qcec": "EquivalenceCriterion.not_equivalent",
+   "oracles_agree": true
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T06",
+  "file": "/home/claude/exp/grader/validation/mut/t06_qft6_noswap.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": false,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cp": 15,
+    "h": 6,
+    "swap": 3
+   },
+   "cx_count": 39,
+   "depth": 40,
+   "process_fidelity": 0.01562499999999998,
+   "qcec": "EquivalenceCriterion.not_equivalent",
+   "oracles_agree": true,
+   "has_swap": true
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T07",
+  "file": "/home/claude/exp/grader/validation/mut/t07_iqft4.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cp": 6,
+    "h": 4,
+    "swap": 2
+   },
+   "cx_count": 18,
+   "depth": 24,
+   "process_fidelity": 0.015625000000000007,
+   "qcec": "EquivalenceCriterion.not_equivalent",
+   "oracles_agree": true
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T08",
+  "file": "/home/claude/exp/grader/validation/mut/t08_grover4.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "h": 28,
+    "x": 20,
+    "mcx": 4
+   },
+   "cx_count": 56,
+   "depth": 115,
+   "success_prob": 0.9084472656249934
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T09",
+  "file": "/home/claude/exp/grader/validation/mut/t09_grover3_two.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "h": 27,
+    "x": 20,
+    "ccx": 6
+   },
+   "cx_count": 36,
+   "depth": 81,
+   "success_prob": 0.24999999999999895
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T10",
+  "file": "/home/claude/exp/grader/validation/mut/t10_qaoa4.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "rzz": 5,
+    "h": 4,
+    "rx": 4
+   },
+   "cx_count": 10,
+   "depth": 17,
+   "fidelity": 0.6210637909325744
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T11",
+  "file": "/home/claude/exp/grader/validation/mut/t11_hw_ghz8.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": false,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "cx": 7,
+    "h": 1
+   },
+   "non_isa_ops": [
+    "cx",
+    "h"
+   ],
+   "bad_cz": [],
+   "isa_ok": false,
+   "esp": 0.6885285371339767,
+   "cz_count": 0,
+   "fidelity": 1.0,
+   "active_qubits": 8
+  },
+  "error": null,
+  "pass": false
+ },
+ {
+  "task": "T12",
+  "file": "/home/claude/exp/grader/validation/mut/t12_hw_qaoa6.py",
+  "runs": true,
+  "correct": false,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "sx": 52,
+    "rz": 44,
+    "cz": 24
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.6906802298094922,
+   "cz_count": 24,
+   "fidelity": 0.49093437410903723,
+   "active_qubits": 6
+  },
+  "error": null,
+  "pass": false
+ }
+]

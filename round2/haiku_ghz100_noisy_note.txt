@@ -1,0 +1,13 @@
+ghz64_chip.py: confidence=90% | predicted ESP=0.1733 | O3 ESP you measured=0.0639 | greedy Prim-style tree growth from every seed plus simulated annealing over connected qubit sets (cost = readout + 2 sx + cz errors, dead cz edges excluded), then GHZ as H + BFS CNOT chain on that tree with CNOT = H CZ H and H = RZ SX RZ
+ghz100_chip.py: confidence=90% | predicted ESP=0.0345 | O3 ESP you measured=0.0 (all 20 seeds placed a CZ on an edge with error 1.0) | same tree-selection and annealing search for 100 qubits, same GHZ CNOT tree construction
+
+ghz64_chip.py: confidence=90% | predicted ESP=0.1688 | O3 ESP you measured=0.0639 (best of 20 seeds) | Greedy Prim-style search over all 133 roots for the min -log(fidelity) connected subtree (cz + readout + H sx costs) in FakeTorino calibration; GHZ via CNOT tree (H-CZ-H), 63 CZs; stabilizer-verified.
+ghz100_chip.py: confidence=88% | predicted ESP=0.0270 | O3 ESP you measured=0 (best of 20 seeds; O3 routing hit a dead/error-1 element) | Same minimum-cost tree approach, 99 CZs; stabilizer-verified.
+
+ghz64_chip.py: confidence=92% | predicted ESP=0.1735 | O3 ESP you measured=0.0639 | k-cardinality-tree search (simulated annealing + exhaustive single-swap check) for the 64-qubit connected subset minimizing sum of -log(1-err) over readout, 2x sx and MST CZ edges (dead edges err=1 excluded); GHZ fanned out along that min-error spanning tree via H.CZ.H (63 CZ, 127 sx, rz virtual), root = worst-sx qubit; Clifford, verified with StabilizerState.equiv
+ghz100_chip.py: confidence=92% | predicted ESP=0.0302 | O3 ESP you measured=0.0 (all 20 seeds route through err=1.0 CZ edges) | same method with k=100 (99 CZ, 199 sx); subset avoids all dead edges and the worst-readout qubits
+
+haiku_ghz ghz100 PASS  {'build_secs': 6.5, 'cz': 99, 'touched': 100, 'esp': 0.0345, 'vs_compiler': 78.7468, 'vs_heuristic': 1.2771, 'noisy_hellinger': 0.03}
+haiku_ghz ghz64 PASS  {'build_secs': 4.1, 'cz': 63, 'touched': 64, 'esp': 0.1733, 'vs_compiler': 2.7106, 'vs_heuristic': 1.0263, 'noisy_hellinger': 0.1742}
+
+[exited with code 144]

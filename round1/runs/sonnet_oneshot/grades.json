@@ -1,0 +1,261 @@
+[
+ {
+  "task": "T01",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t01_ghz5.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cx": 4,
+    "h": 1
+   },
+   "cx_count": 4,
+   "depth": 5,
+   "fidelity": 1.0
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T02",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t02_ghz12_line.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cx": 11,
+    "h": 1
+   },
+   "cx_count": 11,
+   "depth": 7,
+   "fidelity": 1.0,
+   "nonadjacent_2q": [],
+   "max_arity": 2,
+   "twoq_depth": 6
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T03",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t03_w5.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cry": 4,
+    "cx": 4,
+    "x": 1
+   },
+   "cx_count": 12,
+   "depth": 17,
+   "fidelity": 1.0000000000000004
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T04",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t04_w8_line.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cry": 7,
+    "cx": 7,
+    "x": 1
+   },
+   "cx_count": 21,
+   "depth": 29,
+   "fidelity": 1.0,
+   "nonadjacent_2q": [],
+   "max_arity": 2
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T05",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t05_qft5.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cp": 10,
+    "h": 5,
+    "swap": 2
+   },
+   "cx_count": 26,
+   "depth": 32,
+   "process_fidelity": 0.9999999999999991,
+   "qcec": "EquivalenceCriterion.equivalent",
+   "oracles_agree": true
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T06",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t06_qft6_noswap.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cp": 15,
+    "h": 6
+   },
+   "cx_count": 30,
+   "depth": 37,
+   "process_fidelity": 0.9999999999999996,
+   "qcec": "EquivalenceCriterion.equivalent",
+   "oracles_agree": true,
+   "has_swap": false
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T07",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t07_iqft4.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "cp": 6,
+    "h": 4,
+    "swap": 2
+   },
+   "cx_count": 18,
+   "depth": 26,
+   "process_fidelity": 0.9999999999999996,
+   "qcec": "EquivalenceCriterion.equivalent",
+   "oracles_agree": true
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T08",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t08_grover4.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "h": 40,
+    "x": 30,
+    "mcx": 6
+   },
+   "cx_count": 84,
+   "depth": 171,
+   "success_prob": 0.9613189697265527
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T09",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t09_grover3_two.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "h": 11,
+    "x": 6,
+    "cx": 2,
+    "cz": 1,
+    "ccx": 1
+   },
+   "cx_count": 9,
+   "depth": 20,
+   "success_prob": 0.9999999999999982
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T10",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t10_qaoa4.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": true,
+  "detail": {
+   "top_ops": {
+    "rzz": 5,
+    "h": 4,
+    "rx": 4
+   },
+   "cx_count": 10,
+   "depth": 17,
+   "fidelity": 0.9999999999999993
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T11",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t11_hw_ghz8.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "rz": 23,
+    "sx": 15,
+    "cz": 7
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.7233248389955054,
+   "cz_count": 7,
+   "fidelity": 0.9999999999999996,
+   "active_qubits": 8
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "T12",
+  "file": "/home/claude/exp/runs/sonnet_oneshot/t12_hw_qaoa6.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "sx": 48,
+    "rz": 42,
+    "cz": 19
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.6572618033872762,
+   "cz_count": 19,
+   "fidelity": 1.0,
+   "active_qubits": 6
+  },
+  "error": null,
+  "pass": true
+ }
+]

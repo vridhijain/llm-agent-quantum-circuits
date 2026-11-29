@@ -1,0 +1,26 @@
+[
+ {
+  "task": "T05",
+  "file": "/home/claude/exp/grader/validation/mut_forbidden/t05_qft5.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": false,
+  "detail": {
+   "top_ops": {
+    "qft": 1
+   },
+   "forbidden_hits": [
+    "QFTGate",
+    "qft"
+   ],
+   "cx_count": 26,
+   "depth": 34,
+   "process_fidelity": 1.0,
+   "qcec": "EquivalenceCriterion.equivalent",
+   "oracles_agree": true
+  },
+  "error": null,
+  "pass": false
+ }
+]

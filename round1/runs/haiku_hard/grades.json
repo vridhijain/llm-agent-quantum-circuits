@@ -1,0 +1,76 @@
+[
+ {
+  "task": "H1",
+  "file": "/home/claude/exp/runs/haiku_hard/h1_hw_ghz16.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "rz": 62,
+    "sx": 31,
+    "cz": 15
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.7075355113250484,
+   "cz_count": 15,
+   "fidelity": 0.9999999999999998,
+   "active_qubits": 16
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "H2",
+  "file": "/home/claude/exp/runs/haiku_hard/h2_hw_qaoa_cube.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "sx": 106,
+    "rz": 73,
+    "cz": 50,
+    "x": 1
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.6917510255491066,
+   "cz_count": 50,
+   "fidelity": 0.9999999999999996,
+   "active_qubits": 8
+  },
+  "error": null,
+  "pass": true
+ },
+ {
+  "task": "H3",
+  "file": "/home/claude/exp/runs/haiku_hard/h3_hw_w8.py",
+  "runs": true,
+  "correct": true,
+  "constraints_ok": true,
+  "forbidden_ok": null,
+  "detail": {
+   "top_ops": {
+    "rz": 45,
+    "sx": 37,
+    "cz": 14,
+    "x": 5
+   },
+   "non_isa_ops": [],
+   "bad_cz": [],
+   "isa_ok": true,
+   "esp": 0.8082100151791896,
+   "cz_count": 14,
+   "fidelity": 0.9999999999999996,
+   "active_qubits": 8
+  },
+  "error": null,
+  "pass": true
+ }
+]

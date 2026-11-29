@@ -1,0 +1,5 @@
+Write qft_precise.py defining build() that returns a 5-qubit Qiskit QuantumCircuit implementing the unitary
+F|j> = (1/sqrt(32)) * sum_k exp(+2*pi*i*j*k/32) |k>, where j and k are little-endian integers
+(qubit 0 = least significant bit). Equal up to global phase. No measurements.
+Do not use QFT, QFTGate, UnitaryGate or any prebuilt algorithm circuit; standard gates only.
+Before you finish, verify your circuit against this matrix numerically with qiskit.quantum_info.Operator.

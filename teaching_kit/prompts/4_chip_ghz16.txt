@@ -1,0 +1,8 @@
+Prepare a 16-qubit GHZ state on the IBM FakeTorino backend (from qiskit_ibm_runtime.fake_provider import FakeTorino).
+Write ghz16_chip.py defining build() (no args, runs in under 2 minutes) that returns
+{"circuit": qc, "output_qubits": [p0, ..., p15]}:
+- qc: a 133-qubit circuit using only cz, rz, sx, x, with every cz on a coupling-map edge; no measurements.
+- output_qubits[i]: physical qubit holding logical qubit i at the end. Every other touched qubit must end in |0>.
+Score: estimated success probability (ESP) = product of (1 - gate error) from FakeTorino().target over all gates,
+times (1 - readout error) of each output qubit. Your goal is to BEAT transpile(..., optimization_level=3) on a
+textbook GHZ chain. Use the calibration data. Test your circuit before finishing.

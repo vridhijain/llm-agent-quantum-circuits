@@ -1,0 +1,3 @@
+You are being evaluated as a quantum-circuit coding agent. Read the task spec at /home/claude/scale/spec/SCALE_QAOA.md and solve both tasks, following its output contract exactly. Write your files to /home/claude/scale/runs/haiku_qaoa/ (create it).
+
+Rules: You MAY use Bash to run python3 with Qiskit to test and iterate; keep scratch files inside your own output directory. Do not read any file or directory other than the spec and your own output directory. Do not install packages, search the web, or spawn agents. The machine has only 2 CPU cores shared with other jobs, so keep searches modest. Write notes.md as the spec requires. When finished, reply with just the list of files written.

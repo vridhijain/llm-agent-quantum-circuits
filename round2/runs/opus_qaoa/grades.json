@@ -1,0 +1,30 @@
+[
+ {
+  "task": "qaoa12",
+  "file": "runs/opus_qaoa/qaoa12_chip.py",
+  "pass": true,
+  "build_secs": 0.0,
+  "chip_problems": [],
+  "cz": 32,
+  "touched": 16,
+  "fidelity": 1.0,
+  "correct": true,
+  "esp": 0.7397257001037296,
+  "compiler_best": 0.5863149677643712,
+  "vs_compiler": 1.261652423652625
+ },
+ {
+  "task": "qaoa20",
+  "file": "runs/opus_qaoa/qaoa20_chip.py",
+  "pass": true,
+  "build_secs": 0.0,
+  "chip_problems": [],
+  "cz": 54,
+  "touched": 24,
+  "fidelity": 0.9999999999999922,
+  "correct": true,
+  "esp": 0.5520802296902051,
+  "compiler_best": 0.3411267610831216,
+  "vs_compiler": 1.6184019920843469
+ }
+]

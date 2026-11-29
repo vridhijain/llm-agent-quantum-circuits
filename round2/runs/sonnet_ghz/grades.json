@@ -1,0 +1,32 @@
+[
+ {
+  "task": "ghz100",
+  "file": "runs/sonnet_ghz/ghz100_chip.py",
+  "pass": true,
+  "build_secs": 0.3,
+  "chip_problems": [],
+  "cz": 99,
+  "touched": 100,
+  "correct": true,
+  "proof": "100 stabilizers checked on 100-qubit GHZ",
+  "esp": 0.0270482708933135,
+  "compiler_best": 0.00043818748125666173,
+  "vs_compiler": 61.72762128151804,
+  "vs_heuristic": 1.0010761333530975
+ },
+ {
+  "task": "ghz64",
+  "file": "runs/sonnet_ghz/ghz64_chip.py",
+  "pass": true,
+  "build_secs": 0.2,
+  "chip_problems": [],
+  "cz": 63,
+  "touched": 64,
+  "correct": true,
+  "proof": "64 stabilizers checked on 64-qubit GHZ",
+  "esp": 0.16881028362393388,
+  "compiler_best": 0.06391747523633304,
+  "vs_compiler": 2.6410662029400047,
+  "vs_heuristic": 1.0000000000000009
+ }
+]

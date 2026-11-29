@@ -1,0 +1,16 @@
+{"task": "T11", "file": "/home/claude/exp/runs/haiku_oneshot/t11_hw_ghz8.py", "hellinger": 0.7039999112215801}
+{"task": "T11", "file": "/home/claude/exp/runs/haiku_agent/t11_hw_ghz8.py", "hellinger": 0.7039999112215801}
+{"task": "T11", "file": "/home/claude/exp/runs/sonnet_oneshot/t11_hw_ghz8.py", "hellinger": 0.7252489443280052}
+{"task": "T11", "file": "/home/claude/exp/runs/sonnet_agent/t11_hw_ghz8.py", "hellinger": 0.7039999112215801}
+{"task": "T11", "file": "/home/claude/exp/runs/opus_oneshot/t11_hw_ghz8.py", "hellinger": 0.7042499778132763}
+{"task": "T11", "file": "/home/claude/exp/runs/opus_agent/t11_hw_ghz8.py", "hellinger": 0.7014999109051923}
+{"task": "H1", "file": "/home/claude/exp/grader/validation/hard_O3/h1_hw_ghz16.py", "hellinger": 0.5792499730254651}
+{"task": "H3", "file": "/home/claude/exp/grader/validation/hard_O3/h3_hw_w8.py", "hellinger": 0.7106718534864739}
+{"task": "H1", "file": "/home/claude/exp/grader/validation/hard_expert/h1_hw_ghz16.py", "hellinger": 0.6909967438341507}
+{"task": "H3", "file": "/home/claude/exp/grader/validation/hard_expert/h3_hw_w8.py", "hellinger": 0.819257139829918}
+{"task": "H1", "file": "/home/claude/exp/runs/haiku_hard/h1_hw_ghz16.py", "hellinger": 0.6882472529857676}
+{"task": "H3", "file": "/home/claude/exp/runs/haiku_hard/h3_hw_w8.py", "hellinger": 0.811816200593459}
+{"task": "H1", "file": "/home/claude/exp/runs/sonnet_hard/h1_hw_ghz16.py", "hellinger": 0.7002160595830756}
+{"task": "H3", "file": "/home/claude/exp/runs/sonnet_hard/h3_hw_w8.py", "hellinger": 0.8356290508735518}
+{"task": "H1", "file": "/home/claude/exp/runs/opus_hard/h1_hw_ghz16.py", "hellinger": 0.6960000000000005}
+{"task": "H3", "file": "/home/claude/exp/runs/opus_hard/h3_hw_w8.py", "hellinger": 0.8292347783390468}

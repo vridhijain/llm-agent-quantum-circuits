@@ -1,0 +1,11 @@
+{"task": "T12", "file": "/home/claude/exp/runs/haiku_oneshot/t12_hw_qaoa6.py", "ideal_C": 2.0556628718918835, "noisy_C": 2.212, "random_C": 3.0, "retained_gain": 0.8344477586925738}
+{"task": "T12", "file": "/home/claude/exp/runs/haiku_agent/t12_hw_qaoa6.py", "ideal_C": 2.0556628718918835, "noisy_C": 2.216, "random_C": 3.0, "retained_gain": 0.8302119832677384}
+{"task": "T12", "file": "/home/claude/exp/runs/sonnet_oneshot/t12_hw_qaoa6.py", "ideal_C": 2.0556628718918835, "noisy_C": 2.296, "random_C": 3.0, "retained_gain": 0.7454964747710308}
+{"task": "T12", "file": "/home/claude/exp/runs/sonnet_agent/t12_hw_qaoa6.py", "ideal_C": 2.0556628718918835, "noisy_C": 2.219, "random_C": 3.0, "retained_gain": 0.8270351516991122}
+{"task": "T12", "file": "/home/claude/exp/runs/opus_oneshot/t12_hw_qaoa6.py", "ideal_C": 2.0556628718918835, "noisy_C": 2.217, "random_C": 3.0, "retained_gain": 0.8291530394115297}
+{"task": "T12", "file": "/home/claude/exp/runs/opus_agent/t12_hw_qaoa6.py", "ideal_C": 2.0556628718918835, "noisy_C": 2.186, "random_C": 3.0, "retained_gain": 0.8619802989540042}
+{"task": "H2", "file": "/home/claude/exp/grader/validation/hard_O3/h2_hw_qaoa_cube.py", "ideal_C": 4.759767284352287, "noisy_C": 4.95325, "random_C": 6.0, "retained_gain": 0.8439948299971539}
+{"task": "H2", "file": "/home/claude/exp/grader/validation/hard_expert/h2_hw_qaoa_cube.py", "ideal_C": 4.759767284352287, "noisy_C": 4.984, "random_C": 6.0, "retained_gain": 0.8192010960373615}
+{"task": "H2", "file": "/home/claude/exp/runs/haiku_hard/h2_hw_qaoa_cube.py", "ideal_C": 4.759767284352287, "noisy_C": 4.92925, "random_C": 6.0, "retained_gain": 0.8633460369901624}
+{"task": "H2", "file": "/home/claude/exp/runs/sonnet_hard/h2_hw_qaoa_cube.py", "ideal_C": 4.759767284352287, "noisy_C": 5.016, "random_C": 6.0, "retained_gain": 0.79339948671335}
+{"task": "H2", "file": "/home/claude/exp/runs/opus_hard/h2_hw_qaoa_cube.py", "ideal_C": 4.759767284352287, "noisy_C": 4.859, "random_C": 6.0, "retained_gain": 0.919988632459281}

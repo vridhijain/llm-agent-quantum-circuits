@@ -1,0 +1,36 @@
+{
+ "ghz64": {
+  "esp": 0.06391747523633304,
+  "cz": 63,
+  "dead_gates_in_best": 0,
+  "secs": 5.2,
+  "heuristic_esp": 0.16881028362393374,
+  "esp_avoid_broken": 0.03488073695337519,
+  "cz_avoid_broken": 63
+ },
+ "ghz100": {
+  "esp": 0.0,
+  "cz": 99,
+  "dead_gates_in_best": 8,
+  "secs": 5.1,
+  "heuristic_esp": 0.027019194636791016,
+  "esp_avoid_broken": 0.00043818748125666173,
+  "cz_avoid_broken": 431
+ },
+ "qaoa12": {
+  "esp": 0.5863149677643712,
+  "cz": 65,
+  "dead_gates_in_best": 0,
+  "secs": 0.4,
+  "esp_avoid_broken": 0.47435724692783143,
+  "cz_avoid_broken": 63
+ },
+ "qaoa20": {
+  "esp": 0.3411267610831216,
+  "cz": 119,
+  "dead_gates_in_best": 0,
+  "secs": 0.7,
+  "esp_avoid_broken": 0.3020741294364235,
+  "cz_avoid_broken": 140
+ }
+}

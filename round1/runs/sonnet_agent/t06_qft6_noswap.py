@@ -1,0 +1,8 @@
+import numpy as np
+from qiskit import QuantumCircuit
+def build():
+    n=6; qc=QuantumCircuit(n)
+    for j in range(n-1,-1,-1):
+        qc.h(j)
+        for k in range(j-1,-1,-1): qc.cp(np.pi/2**(j-k),k,j)
+    return qc

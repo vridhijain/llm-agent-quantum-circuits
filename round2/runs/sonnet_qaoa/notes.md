@@ -1,0 +1,2 @@
+qaoa12_chip.py: confidence=90% | predicted ESP=0.6125 | O3 ESP you measured=0.5863 (best of seeds 0-19) | precomputed best of ~200 O3 FakeTorino transpile seeds (100-299), ISA circuit embedded as gate list, touches 14 qubits, fidelity 1.0
+qaoa20_chip.py: confidence=85% | predicted ESP=0.3543 | O3 ESP you measured=0.3411 (best of seeds 0-19) | precomputed best of ~400 O3 FakeTorino transpile seeds filtered to <=24 touched qubits (seed 99), embedded gate list, touches 21 qubits, fidelity 1.0

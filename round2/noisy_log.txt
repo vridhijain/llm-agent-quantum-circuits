@@ -1,0 +1,7 @@
+{'retained': 0.8607964814620501, 'ideal_cut': 12.005646579323365, 'noisy_cut': 11.58725, 'file': 'runs/haiku_qaoa/qaoa12_chip.py', 'task': 'qaoa12'}
+{'retained': 0.8626263705906779, 'ideal_cut': 12.005646579323365, 'noisy_cut': 11.59275, 'file': 'runs/sonnet_qaoa/qaoa12_chip.py', 'task': 'qaoa12'}
+{'file': 'runs/haiku_qaoa/qaoa20_chip.py', 'error': 'timeout 420s'}
+{'file': 'runs/sonnet_qaoa/qaoa20_chip.py', 'error': 'timeout 420s'}
+{'hellinger': 0.17419393820416768, 'file': 'runs/haiku_ghz/ghz64_chip.py', 'task': 'ghz64'}
+{'file': 'runs/sonnet_ghz/ghz64_chip.py', 'error': 'timeout 420s'}
+{'hellinger': 0.1754871785504843, 'file': 'runs/opus_ghz/ghz64_chip.py', 'task': 'ghz64'}
